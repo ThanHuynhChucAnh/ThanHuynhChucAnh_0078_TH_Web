@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CandyShop - Thế Giới Kẹo Ngọt</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top custom-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-gradient" href="#">
+        <i class="fa-solid fa-candy-cane me-2"></i>
+        CandyShop
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">
+              <i class="fa-solid fa-house me-1"></i>
+              Trang Chủ
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">
+              <i class="fa-solid fa-envelope me-1"></i>
+              Liên hệ
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero-banner position-relative overflow-hidden">
+    <img src="https://cdn2.fptshop.com.vn/unsafe/1920x0/filters:format(webp):quality(75)/banh_keo_my_xach_tay_3aa4d383f2.jpg" alt="Candy Shop Banner" class="banner-img">
+    
+    <div class="banner-overlay d-flex align-items-center">
+      <div class="container text-start text-white">
+        <div class="row">
+          <div class="col-md-7 ps-4 ps-md-0">
+            <span class="badge bg-pink-badge mb-3 px-3 py-2 rounded-pill fw-bold text-uppercase tracking-wider">Sweet World 2026</span>
+            <h1 class="display-3 fw-bold mb-3 line-height-sm">Thế Giới Kẹo Ngọt</h1>
+            <p class="lead mb-4 text-white-50">Xin chào bạn đã đến với thế giới kẹo ngọt. Ngập tràn các loạikẹo nhập khẩu cao cấp, giòn rụm, thơm ngon khó cưỡng!</p>
+            <a href="#products-section" class="btn btn-pink rounded-pill px-4 py-2.5 fw-bold shadow-md">
+              <i class="fa-solid fa-bag-shopping me-2"></i>Mua Sắm Ngay
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="products-section" class="container my-5">
+    <div class="row g-4">
+
+      <main class="col-lg-9">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+          <div class="col">
+            <div class="card h-100 product-card position-relative">
+              <img src="/image/m&m.jpg" class="card-img-top" alt="M&M">
+              <div class="card-body text-center d-flex flex-column justify-content-between">
+                <div class="mb-3">
+                  <h5 class="fw-bold">M&M</h5>
+                  <p class="text-muted small">Kẹo socola sữa bọc đường màu sắc vui nhộn.</p>
+                </div>
+                <div>
+                  <p class="card-price mb-3">$10.000đ</p>
+                  <button class="btn btn-pink w-100 rounded-pill position-relative" style="z-index:2;">
+                    <i class="fa-solid fa-cart-shopping me-2"></i>Mua ngay
+                  </button>
+                </div>
+                <a href="detail.html?id=mm" class="stretched-link"></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div class="card h-100 product-card position-relative">
+              <img src="/image/snickers.jpg" class="card-img-top" alt="Snickers">
+              <div class="card-body text-center d-flex flex-column justify-content-between">
+                <div class="mb-3">
+                  <h5 class="fw-bold">SNICKERS</h5>
+                  <p class="text-muted small">Thỏi năng lượng socola hạt đậu phộng béo ngậy.</p>
+                </div>
+                <div>
+                  <p class="card-price mb-3">$15.000đ</p>
+                  <button class="btn btn-pink w-100 rounded-pill position-relative" style="z-index:2;">
+                    <i class="fa-solid fa-cart-shopping me-2"></i>Mua ngay
+                  </button>
+                </div>
+                <a href="detail.html?id=snickers" class="stretched-link"></a>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col">
+            <div class="card h-100 product-card position-relative">
+              <img src="/image/dynamite.jpg" class="card-img-top" alt="Dynamite">
+              <div class="card-body text-center d-flex flex-column justify-content-between">
+                <div class="mb-3">
+                  <h5 class="fw-bold">DYNAMITE</h5>
+                  <p class="text-muted small">Kẹo nhân socola hương bạc hà, dâu thơm mát.</p>
+                </div>
+                <div>
+                  <p class="card-price mb-3">$3.000đ</p>
+                  <button class="btn btn-pink w-100 rounded-pill position-relative" style="z-index:2;">
+                    <i class="fa-solid fa-cart-shopping me-2"></i>Mua ngay
+                  </button>
+                </div>
+                <a href="detail.html?id=dynamite" class="stretched-link"></a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+
+      <aside class="col-lg-3">
+        <div class="custom-sidebar p-4 rounded-4 text-center">
+          <h5 class="fw-bold mb-4">Theo Dõi Chúng Tôi</h5>
+          <div class="d-flex flex-column gap-3">
+            <a href="#" class="btn-social fb"><i class="fab fa-facebook-f me-2"></i>Facebook</a>
+            <a href="#" class="btn-social tw"><i class="fab fa-twitter me-2"></i>Twitter</a>
+            <a href="#" class="btn-social ig"><i class="fab fa-instagram me-2"></i>Instagram</a>
+            <a href="#" class="btn-social ln"><i class="fab fa-linkedin-in me-2"></i>LinkedIn</a>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+
+  <footer class="custom-footer text-white mt-5 py-5">
+    <div class="container">
+      <div class="row g-4 text-center text-md-start">
+        <div class="col-md-4">
+          <h5 class="fw-bold text-pink-light mb-3">VỀ CHÚNG TÔI</h5>
+          <p class="small text-white-50">Cửa hàng chuyên cung cấp sỉ và lẻ các loại kẹo nhập khẩu cao cấp.</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="fw-bold text-pink-light mb-3">CHÍNH SÁCH</h5>
+          <ul class="list-unstyled small text-white-50 lh-lg">
+            <li><a href="#" class="text-white-50 text-decoration-none">Chính sách bảo mật</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none">Điều khoản dịch vụ</a></li>
+            <li><a href="#" class="text-white-50 text-decoration-none">Chính sách đổi trả hàng</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5 class="fw-bold text-pink-light mb-3">LIÊN HỆ</h5>
+          <p class="small text-white-50 mb-1"><i class="fa-solid fa-location-dot me-2"></i>TP.HCM</p>
+          <p class="small text-white-50 mb-1"><i class="fa-solid fa-phone me-2"></i>1900 6789</p>
+          <p class="small text-white-50"><i class="fa-solid fa-envelope me-2"></i>support@candyshop.com</p>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="text-center text-white-50 small">
+        © 2026 CandyShop. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
